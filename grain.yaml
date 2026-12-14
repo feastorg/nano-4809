@@ -1,0 +1,33 @@
+grain_schema_version: "1.0"
+
+id: "nano-4809"
+name: "Nano 4809"
+status: "concept"
+category: "module"
+
+summary: "Nano-format ATmega4809 development board, pin-compatible with the Arduino Nano Every (in design)."
+
+version:
+  hardware: null
+
+license:
+  hardware: "CERN-OHL-S-2.0"
+  firmware: null
+  documentation: null
+
+repository:
+  url: "https://github.com/feastorg/nano-4809"
+
+compatibility: ["Arduino Nano Every"]
+
+related_slices: null
+
+hardware:
+  form_factor: "arduino-nano"
+  pcb_layers: 2
+
+firmware: null
+
+metadata:
+  tags: ["nano", "atmega4809", "dev-board"]
+  updated: "2026-12-13"
