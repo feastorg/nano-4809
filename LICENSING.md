@@ -9,10 +9,10 @@ This project contains both software and hardware components, which are licensed 
 ## License Structure
 
 - **Software Components**: Licensed under the GNU General Public License version 3.0 or, at your option, any later version (GPL-3.0-or-later)
-  - See: [LICENSES/LICENSE_SW](LICENSES/LICENSE_SW)
+  - See: [LICENSES/GPL-3.0-or-later.txt](LICENSES/GPL-3.0-or-later.txt)
   - SPDX-License-Identifier: GPL-3.0-or-later
 - **Hardware Components**: Licensed under the CERN Open Hardware Licence Version 2 – Strongly Reciprocal (CERN-OHL-S-2.0)
-  - See: [LICENSES/LICENSE_HW](LICENSES/LICENSE_HW)
+  - See: [LICENSES/CERN-OHL-S-2.0.txt](LICENSES/CERN-OHL-S-2.0.txt)
   - SPDX-License-Identifier: CERN-OHL-S-2.0
 
 ## Scope
@@ -64,8 +64,8 @@ Neither GPL-3.0 nor CERN-OHL-S-2.0 grants any trademark rights. Accordingly, thi
 
 The complete and authoritative license texts are located in the `LICENSES/` directory:
 
-- [LICENSES/LICENSE_SW](LICENSES/LICENSE_SW) – GNU General Public License v3.0 or later
-- [LICENSES/LICENSE_HW](LICENSES/LICENSE_HW) – CERN Open Hardware Licence Version 2 – Strongly Reciprocal
+- [LICENSES/GPL-3.0-or-later.txt](LICENSES/GPL-3.0-or-later.txt) – GNU General Public License v3.0 or later
+- [LICENSES/CERN-OHL-S-2.0.txt](LICENSES/CERN-OHL-S-2.0.txt) – CERN Open Hardware Licence Version 2 – Strongly Reciprocal
 
 **In the event of any conflict between this summary document and the full license texts, the full license texts shall prevail.**
 
