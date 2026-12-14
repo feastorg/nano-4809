@@ -1,18 +1,23 @@
-# nano-dev-boards
+# nano-4809
 
-Nano-format MCU development boards designed in KiCad.
+A Nano-format ATmega4809 development board, pin-compatible with the Arduino Nano Every.
 
-## Status
+**In design.** The schematic and board in [`hardware/`](hardware/) are still the nano-328p
+circuit with the USB bridge started; the 4809 circuit is not drawn yet, so `just check` fails.
+The remaining work is in the [open issues](https://github.com/feastorg/nano-4809/issues).
 
-The development status of various versions of the Arduino Nano V3.3 KiCAD project is indicated below:
+**Board:** KiCad project in [`hardware/`](hardware/) · details in [`grain.yaml`](grain.yaml)
 
-![Status: Planning](https://img.shields.io/badge/Status-Planning-3B82F6?logoColor=white&color=3B82F6)
-![Status: Development](https://img.shields.io/badge/Status-Development-FBBF24?logoColor=white&color=FBBF24)
-![Status: Testing](https://img.shields.io/badge/Status-Testing-F97316?logoColor=white&color=F97316)
-![Status: Production](https://img.shields.io/badge/Status-Production-10B981?logoColor=white&color=10B981)
+## Development
 
-| Project       | Status                                                                                                      | Description                                                 |
-| ------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
-| Nano Every    | ![Status: Development](https://img.shields.io/badge/Status-Development-FBBF24?logoColor=white&color=FBBF24) | Nano format featuring ATmega4809 microcontroller.           |
-| Nano Original | ![Status: Testing](https://img.shields.io/badge/Status-Testing-F97316?logoColor=white&color=F97316)         | A recreation of the beloved Arduino Nano V3.3.              |
-| Nano Shield   | ![Status: Testing](https://img.shields.io/badge/Status-Testing-F97316?logoColor=white&color=F97316)         | A breakout shield board for Nano-format development boards. |
+`just check` runs ERC and DRC (with schematic parity) on the board and fails on any error.
+
+## References
+
+- [Designing Arduino Nano Hardware](https://docs.arduino.cc/learn/hardware/nano-pcb-guide/)
+- Arduino Nano Every datasheet and schematic (ABX00028): [`docs/datasheets/`](docs/datasheets/)
+- Candidate parts and related designs: [`docs/future-work.md`](docs/future-work.md)
+
+## License
+
+Hardware under CERN-OHL-S-2.0, software under GPL-3.0-or-later: see [LICENSING.md](LICENSING.md).

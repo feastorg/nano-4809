@@ -1,4 +1,4 @@
-# nano-dev-boards task runner
+# nano-4809 task runner
 
 set dotenv-load := false
 
@@ -6,25 +6,25 @@ set dotenv-load := false
 #   KICAD_CLI="flatpak run --command=kicad-cli org.kicad.KiCad" just check
 kicad_cli := env("KICAD_CLI", "kicad-cli")
 
+# The KiCad project in hardware/
+board := "nano_every"
+
 # Show available recipes
 default:
     @just --list
 
-# ERC and DRC on the boards in testing; fails on any error-level violation
-check: (board "nano_original") (board "nano_shield")
+# ERC and DRC on the board; fails on any error-level violation
+check: erc drc
 
-# ERC and DRC on one board, e.g. `just board nano_every`
-board name: (erc name) (drc name)
-
-# ERC on one board; report in build/<name>-erc.rpt
-erc name:
+# ERC; report in build/erc.rpt
+erc:
     mkdir -p build
-    {{kicad_cli}} sch erc --severity-error --exit-code-violations -o build/{{name}}-erc.rpt {{name}}/{{name}}.kicad_sch
+    {{kicad_cli}} sch erc --severity-error --exit-code-violations -o build/erc.rpt hardware/{{board}}.kicad_sch
 
-# DRC with schematic parity on one board; report in build/<name>-drc.rpt
-drc name:
+# DRC with schematic parity; report in build/drc.rpt
+drc:
     mkdir -p build
-    {{kicad_cli}} pcb drc --schematic-parity --severity-error --exit-code-violations -o build/{{name}}-drc.rpt {{name}}/{{name}}.kicad_pcb
+    {{kicad_cli}} pcb drc --schematic-parity --severity-error --exit-code-violations -o build/drc.rpt hardware/{{board}}.kicad_pcb
 
 # Remove reports
 clean:
