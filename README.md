@@ -86,6 +86,8 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 
 - [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
 
+The box stays unticked: check 7 waits on #4, live JLC stock checked at order time.
+
 On the board files as merged by PR #12, 2026-12-15, with bread-infra v1.21.4:
 
 1. Build and order sheet: passed on d10530a, 2026-12-15. Main's Docs Pipeline run
@@ -114,7 +116,9 @@ On the board files as merged by PR #12, 2026-12-15, with bread-infra v1.21.4:
    on /VIN; JP1's `1` and `3` are over DTR and RTS; the test pads read `UPDI`, `+5V` and `GND`.
 7. Open issues: not passed. #4 (live JLC stock, checked at order) affects the order; #7 (board
    entry and bootloader) and #1 (architecture) are open too.
-8. Renders: wait for sign-off of main's build on the board's site:
+8. Renders: passed. The renders of main's build of d10530a were signed off on 2026-12-15.
+   d10530a stays the commit to order from: main's later d90c223 only removed the
+   unused footprint library, and its JLC BOM and CPL are byte-identical to d10530a's. The renders:
    - [board top](https://feastorg.github.io/nano-4809/renders/board_top.png)
    - [board bottom](https://feastorg.github.io/nano-4809/renders/board_bottom.png)
    - [JLC panel top](https://feastorg.github.io/nano-4809/kibot/nano-4809_JLC_panel_top.png)
