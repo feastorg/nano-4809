@@ -6125,6 +6125,17 @@
 		)
 		(uuid "1914cae4-bdf9-4f71-bfb5-4564cf968077")
 	)
+	(text "VIN 7 to 21 V. VOUT = 0.596 V x (1 + R11/R12) = 4.95 V (TI SLVSDG7A eq. 7).\nEN (R13/R14, 1 Mohm internal pull-down): on at 5.9 V (6.3 V worst case), off at 5.4 V (eq. 1, 2).\nCOUT 3 x 22u: fo = 3.95/(VOUT x 30 uF) = 27 kHz (eq. 14); C20 = 1/(2 pi fo R11) = 60 pF, 56p fitted (eq. 16).\nL1 10 uH: ripple 0.76 A p-p at 21 V in; peak 1.61 A worst case (eq. 10), under Isat 1.95 A.\nD7 (22 V standoff) clamps hot-plug ringing on the ceramic input caps, not a rated surge."
+		(exclude_from_sim no)
+		(at 20.32 270.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ac2d915-de24-4c4a-a81e-3864c52cc75f")
+	)
 	(text "USART3 alternate pins: PB4 = TX (MCU_TX),\nPB5 = RX (MCU_RX), to the CH340X."
 		(exclude_from_sim no)
 		(at 17.78 198.12 0)
@@ -6205,17 +6216,6 @@
 			(justify left bottom)
 		)
 		(uuid "8126f02a-5c2f-4668-b6bd-b4d34b2d202a")
-	)
-	(text "VIN 7 to 21 V. VOUT = 0.596 V x (1 + R11/R12) = 4.95 V (TI SLVSD26C eq. 7).\nUVLO by R13/R14: on at 6.4 V (6.9 V worst case), off at 5.9 V (eq. 1, 2).\nL1 10 uH: ripple 0.76 A p-p at 21 V in; peak 1.38 A at a 1 A load.\nD7 (22 V standoff, 24.4 V min breakdown) clamps hot-plug ringing on the ceramic\ninput caps, which could otherwise reach twice VIN, past U3's 30 V maximum."
-		(exclude_from_sim no)
-		(at 20.32 270.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a3526035-eb2b-422a-a84b-13dc7ffd6b4b")
 	)
 	(text "USB-UART (CH340X, 5 V)"
 		(exclude_from_sim no)
@@ -6944,6 +6944,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 262.89) (xy 205.74 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49f23113-d317-4b0b-84d7-8c1a7630f04e")
+	)
+	(wire
+		(pts
 			(xy 182.88 236.22) (xy 177.8 236.22)
 		)
 		(stroke
@@ -7071,6 +7081,16 @@
 			(type default)
 		)
 		(uuid "5f774599-b549-4e45-862c-569642113f83")
+	)
+	(wire
+		(pts
+			(xy 205.74 270.51) (xy 205.74 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60fa1463-a7f5-4bc2-a9ec-69715baf493c")
 	)
 	(wire
 		(pts
@@ -10107,6 +10127,120 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 205.74 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a89d5cb-40ee-4f29-b781-e472bafddbef")
+		(property "Reference" "C22"
+			(at 208.28 265.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u 25V X5R"
+			(at 208.28 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 205.74 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 205.74 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 205.74 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A226MAQNNNE"
+			(at 205.74 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 205.74 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fbb0bce-1514-487a-936e-392e7e9c2c2e")
+		)
+		(pin "2"
+			(uuid "bf3ab0e4-1ccd-4de4-8558-1403fa89bc50")
+		)
+		(instances
+			(project "nano_4809"
+				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 243.84 233.68 0)
 		(unit 1)
 		(body_style 1)
@@ -11659,7 +11793,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56.2k"
+		(property "Value" "121k"
 			(at 86.36 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11714,7 +11848,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF5622TCE"
+		(property "MPN" "0402WGF1213TCE"
 			(at 83.82 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -11725,7 +11859,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C54968"
+		(property "LCSC" "C11693"
 			(at 83.82 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -12527,7 +12661,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "249k"
+		(property "Value" "390k"
 			(at 86.36 233.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12582,7 +12716,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF2493TCE"
+		(property "MPN" "0402WGF3903TCE"
 			(at 83.82 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -12593,7 +12727,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11425"
+		(property "LCSC" "C25782"
 			(at 83.82 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -17591,7 +17725,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "75p 50V C0G"
+		(property "Value" "56p 50V C0G"
 			(at 203.2 233.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17646,7 +17780,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402CG750J500NT"
+		(property "MPN" "0402CG560J500NT"
 			(at 200.66 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -17657,7 +17791,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C37809"
+		(property "LCSC" "C1572"
 			(at 200.66 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -19851,6 +19985,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 205.74 260.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "cf5820cc-b707-48cc-bf10-c06baaa6c59e")
+		(property "Reference" "#PWR064"
+			(at 205.74 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 205.74 256.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4df8ffc4-d8da-4683-a039-1d5875e21cac")
+		)
+		(instances
+			(project "nano_4809"
+				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 20.32 163.83 0)
 		(unit 1)
@@ -21459,6 +21670,83 @@
 			(project "nano_4809"
 				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 205.74 273.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f3c8c34b-7fda-407b-a4c8-dcd14abbac8a")
+		(property "Reference" "#PWR065"
+			(at 205.74 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 277.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "febfd006-14fc-4761-925a-e9f7810c4e4e")
+		)
+		(instances
+			(project "nano_4809"
+				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)

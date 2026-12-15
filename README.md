@@ -28,13 +28,28 @@ fails DRC on schematic parity. The remaining work is in the
 
 ## Power
 
-- VIN, 7 to 21 V, as on the Nano Every: U3 (TPS54202, 28 V maximum operating) makes +5V.
-  R13/R14 start it at 6.4 V (6.9 V worst case) and stop it at 5.9 V. Every part on VIN is rated
-  50 V (C14, C15, C16, R13) or more, and D7 (SMAJ22A) clamps the ringing of a hot-plugged supply
-  on the ceramic input caps. VIN has no reverse-polarity protection, as on nano-328p.
-- USB: VBUS through F1 (500 mA PTC) and D2 (Schottky) to +5V. The buck's 4.95 V sits above the
-  USB path, so D2 is off when both are present.
+- VIN, 7 to 21 V, as on the Nano Every: U3 (TPS54202H, 4.5 to 28 V) makes +5V. R13/R14 and
+  U3's internal 1 MΩ EN pull-down start it at 5.9 V (6.3 V worst case) and stop it at 5.4 V
+  (TI SLVSDG7A eq. 1 and 2).
+- Ratings on VIN: U3 28 V operating and 30 V absolute maximum; C14, C15, C16 and R13 50 V. D7
+  (SMAJ22A, 22 V standoff) clamps the ringing of a hot-plugged supply on the ceramic input caps.
+  It is not a surge protector: its 35.5 V clamp at 11.3 A is past U3's 30 V maximum. VIN has no
+  reverse-polarity protection, as on nano-328p.
+- USB: VBUS through F1 (500 mA PTC) and D2 (Schottky) to +5V. The buck's output (4.74 to
+  5.16 V) and the USB path can both feed +5V at once, which is harmless: D2 keeps +5V out of
+  VBUS.
 - U4 (AP2112K-3.3) feeds the header's 3V3 pin from +5V.
+
+## Bench bring-up
+
+Check these on the first boards; both hold for the genuine Nano Every too:
+
+- Auto-reset from the IDE (see JP1 above).
+- +5V on USB power under load. It is VBUS less F1 and D2: about 4.4 V at VBUS 4.75 V and
+  100 mA (0.08 V across F1 at its 0.8 Ω R1max, roughly 0.3 V across D2). The ATmega4809 needs
+  4.5 V for clocks above 10 MHz (DS40002173C), and the board runs at 16 MHz.
+- Inrush at USB attach. About 78 µF (nominal) sits behind VBUS: C5 and C6 on VUSB, and the +5V
+  and 3.3 V caps through D2. USB 2.0 allows 10 µF at attach.
 
 ## Bill of materials
 
