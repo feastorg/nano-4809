@@ -1,12 +1,42 @@
 # nano-4809
 
-A Nano-format ATmega4809 development board, pin-compatible with the Arduino Nano Every.
+A Nano-format ATmega4809 development board with the Arduino Nano Every's pin map:
+ATmega4809-AU (TQFP-48), CH340X USB-UART on USB-C, TPS54202 buck from VIN.
 
-**In design.** The schematic and board in [`hardware/`](hardware/) are still the nano-328p
-circuit with the USB bridge started; the 4809 circuit is not drawn yet, so `just check` fails.
-The remaining work is in the [open issues](https://github.com/feastorg/nano-4809/issues).
+**In design.** The schematic in [`hardware/`](hardware/) is the 4809 circuit; the board is still
+nano-328p's layout and is laid out again in
+[#3](https://github.com/feastorg/nano-4809/issues/3). Until then `just check` passes ERC and
+fails DRC on schematic parity. The remaining work is in the
+[open issues](https://github.com/feastorg/nano-4809/issues).
 
 **Board:** KiCad project in [`hardware/`](hardware/) · details in [`grain.yaml`](grain.yaml)
+
+## Programming
+
+- The CH340X (U2) bridges USB to USART3 on its alternate pins, PB4 (TX) and PB5 (RX), as on the
+  Every. Uploads use an Optiboot bootloader on that port through MegaCoreX with the Nano Every
+  pin numbering; the stock "Arduino Nano Every" board entry expects the Every's SAMD11 bridge
+  and does not work.
+- The bootloader goes on once, over UPDI, through the pads TP1 (UPDI, through R6 470R), TP2
+  (+5V) and TP3 (GND). That step must also set the reset pin to RESET (fuse SYSCFG0
+  RSTPINCFG): the factory value is GPIO.
+- Auto-reset: the CH340X's pin 6 is DTR# when R5 joins it to pin 5 (WCH CH340DS1 V3C, 5.3).
+  DTR# falling pulls RESET low through C10; D6 clamps the rising edge to +5V.
+
+## Power
+
+- VIN, 6.5 to 12 V: U3 (TPS54202) makes +5V. R13/R14 hold it off below about 6 V. Keep VIN at
+  12 V or below: C15 is a 25 V tantalum, surge-derated to 50 % on a hot-plugged input, as on
+  nano-328p.
+- USB: VBUS through F1 (500 mA PTC) and D2 (Schottky) to +5V. The buck's 4.95 V sits above the
+  USB path, so D2 is off when both are present.
+- U4 (AP2112K-3.3) feeds the header's 3V3 pin from +5V.
+
+## Bill of materials
+
+The schematic is the BOM. Each fitted part carries `Manufacturer`, `MPN` and `LCSC`: a JLC/LCSC
+part number when JLC places it, or `hand` when it is soldered by hand (the two pin headers).
+`just bom` writes `build/bom.csv`, one row per value, footprint and MPN.
 
 ## Development
 
