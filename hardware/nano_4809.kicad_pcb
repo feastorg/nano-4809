@@ -835,6 +835,7 @@
 		(property "Reference" "TP3"
 			(at -0.1 -1.6 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3d842b7e-1efb-46c5-81ab-b419f3b881c7")
 			(effects
 				(font
@@ -844,12 +845,12 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 0 1.55 0)
-			(layer "F.Fab")
+			(at 0 -1.67 0)
+			(layer "F.SilkS")
 			(uuid "9d7f5e34-c8d6-499e-b319-753799058346")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -2849,6 +2850,7 @@
 		(property "Reference" "TP1"
 			(at -2.3 -0.5 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "08e2bfb4-affb-42cc-857c-cf594da58a8c")
 			(effects
 				(font
@@ -2858,12 +2860,12 @@
 			)
 		)
 		(property "Value" "UPDI"
-			(at 0 1.55 0)
-			(layer "F.Fab")
+			(at -2.6 0 0)
+			(layer "F.SilkS")
 			(uuid "f6c1f601-b937-4826-910a-66503ea2804a")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
@@ -4003,6 +4005,7 @@
 		(property "Reference" "TP2"
 			(at -1.7 0.3 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "f3b7e4bc-cc3e-4563-818f-b2970499030d")
 			(effects
 				(font
@@ -4012,12 +4015,12 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 0 1.55 0)
-			(layer "F.Fab")
+			(at -2.33 0 0)
+			(layer "F.SilkS")
 			(uuid "233669b8-7125-4350-8a33-5e4fcfa4d611")
 			(effects
 				(font
-					(size 1 1)
+					(size 0.8 0.8)
 					(thickness 0.15)
 				)
 			)
