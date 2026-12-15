@@ -159,7 +159,6 @@
 			(outputdirectory "outputs")
 		)
 	)
-	(property "SOURCE_STAMP" "UNSTAMPED")
 	(footprint "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "1282ee76-4fc8-4e2e-aede-edf167f17873")
@@ -11567,7 +11566,7 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R6"
-			(at -1.8 -1.1 0)
+			(at -2.52 0 0)
 			(layer "B.SilkS")
 			(uuid "de34bbbb-8f55-49a4-aeef-299d2e1f4d4b")
 			(effects
@@ -14254,6 +14253,17 @@
 		(layer "Edge.Cuts")
 		(uuid "a53c384c-d326-46f8-b737-d50e339a0bd6")
 	)
+	(gr_text "${SOURCE_STAMP_PATH}"
+		(at 70.64 76.865 0)
+		(layer "F.SilkS")
+		(uuid "4e86ae0d-3dc0-4f33-bf36-125d37dfff97")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "7-21V"
 		(at 95.12 89.07 0)
 		(layer "F.SilkS")
@@ -14276,15 +14286,28 @@
 			)
 		)
 	)
+	(gr_text "${SOURCE_STAMP_REV}"
+		(at 96.375 87.95 0)
+		(layer "B.SilkS")
+		(uuid "56e5d6c8-4f1d-4908-84aa-ff13fd865c50")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
 	(gr_text "nano-4809"
-		(at 74.67 77.07 0)
-		(layer "F.SilkS")
+		(at 85.55 78.02 0)
+		(layer "B.SilkS")
 		(uuid "16b7ab35-c46b-432f-b5e0-d3b7aef1a39e")
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1 1)
 				(thickness 0.15)
 			)
+			(justify mirror)
 		)
 	)
 	(segment

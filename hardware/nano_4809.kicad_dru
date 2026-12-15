@@ -12,3 +12,9 @@
 	(severity ignore)
 	(condition "(A.Reference == 'U1' && (B.Reference == 'C3' || B.Reference == 'C9')) || (B.Reference == 'U1' && (A.Reference == 'C3' || A.Reference == 'C9'))")
 	(constraint courtyard_clearance (min 0mm)))
+
+# The source stamp's path run is 0.75 mm text: at 0.8 mm it is longer than any free strip
+# on the board. The condition matches the text as written, ${SOURCE_STAMP_PATH}.
+(rule "source stamp path"
+	(condition "A.Type == 'Text' && A.Text == '*SOURCE_STAMP_PATH*'")
+	(constraint text_height (min 0.75mm)))

@@ -788,6 +788,7 @@
     ]
   ],
   "text_variables": {
-    "SOURCE_STAMP": "UNSTAMPED"
+    "SOURCE_STAMP_PATH": "UNSTAMPED",
+    "SOURCE_STAMP_REV": "UNSTAMPED"
   }
 }
