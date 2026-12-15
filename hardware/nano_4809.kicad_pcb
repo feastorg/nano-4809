@@ -1603,9 +1603,8 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R7"
-			(at 0 -1.17 0)
+			(at -0.401 1.2 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "596bdda4-cd4a-4143-be44-ebe3b73c5f45")
 			(effects
 				(font
@@ -2952,6 +2951,7 @@
 		(property "Reference" "D5"
 			(at 2.8 -0.6 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "2f3831fa-9690-49d6-8d39-480992ce79f3")
 			(effects
 				(font
@@ -3185,7 +3185,7 @@
 		(descr "TQFP, 48 Pin (JEDEC MS-026 variation ABC, 1.00mm body thickness, https://www.jedec.org/document_search?search_api_views_fulltext=MS-026, https://ww1.microchip.com/downloads/en/PackagingSpec/00000049BZ.pdf#page=666)")
 		(tags "TQFP QFP P48GA-50-HAA-2 pkg_3304 PTQP0048KC-A C48-11 PFB0048A")
 		(property "Reference" "U1"
-			(at 6.2225 0.9899 0)
+			(at 5.5932 2.9062 0)
 			(layer "F.SilkS")
 			(uuid "3b65122c-b070-454d-88d0-67f21cfb1190")
 			(effects
@@ -6909,7 +6909,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C12"
-			(at 1.6 -1.1 0)
+			(at 0 -1.9 0)
 			(layer "B.SilkS")
 			(uuid "0e5eb05e-9b02-4837-bca0-1a7da87e5bbc")
 			(effects
@@ -8625,7 +8625,7 @@
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R5"
-			(at -1.1 -1.1 0)
+			(at -2 0 0)
 			(layer "B.SilkS")
 			(uuid "94205db2-1167-4cf2-bb8b-e3575b61bd0f")
 			(effects
@@ -9210,7 +9210,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing)")
 		(tags "capacitor")
 		(property "Reference" "C19"
-			(at -2.3 1.2 0)
+			(at 0 1.58 90)
 			(layer "B.SilkS")
 			(uuid "c43756e9-cb88-4ff6-aca6-8d0231b6d05c")
 			(effects
@@ -9837,7 +9837,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C7"
-			(at -1.9799 0 0)
+			(at 1.4001 -1.3576 0)
 			(layer "B.SilkS")
 			(uuid "fba8894d-14c0-4da1-a84b-864a675f3b6c")
 			(effects
@@ -11177,7 +11177,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C13"
-			(at 1.1 -1.8 0)
+			(at 1.6 -1 0)
 			(layer "B.SilkS")
 			(uuid "da0138cb-0899-470a-8198-23efb922a5ce")
 			(effects
@@ -13588,7 +13588,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C17"
-			(at 2.1 -1.1 0)
+			(at 0 -1.1 0)
 			(layer "B.SilkS")
 			(uuid "82071d84-251f-4a10-9c9e-2cad24293182")
 			(effects
@@ -14254,8 +14254,19 @@
 		(layer "Edge.Cuts")
 		(uuid "a53c384c-d326-46f8-b737-d50e339a0bd6")
 	)
-	(gr_text "VIN 7-21V"
-		(at 97.17 89.22 0)
+	(gr_text "7-21V"
+		(at 95.12 89.07 0)
+		(layer "F.SilkS")
+		(uuid "d8e345eb-dceb-4416-b648-332cd048587c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "VIN"
+		(at 98.77 88.97 0)
 		(layer "F.SilkS")
 		(uuid "8c22bfc3-0b4a-4851-a6b5-0f9140de5f80")
 		(effects
