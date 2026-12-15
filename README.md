@@ -14,15 +14,18 @@ four layers, parts on both sides.
 
 ## Layout
 
-- Four layers on the fleet stackup: F signals and a GND pour, In1 solid GND, In2 signals, B
-  signals with a +5V pour and a GND pour under the buck. U1 sits at 45 degrees.
-- In2 carries +5V in one strip under U1's north side, between the D6 lane and the D8, MOSI and
-  MISO lanes. It joins the CH340X, the left-hand +5V area of B, U1 pin 42 with C7 and the
-  buck's output.
-- USB: the USB net class is 0.15 mm tracks with a 0.2 mm gap, 89.8 Ω differential over In1 on
-  this stackup (IPC-2141 microstrip, 0.1 mm prepreg, εr 4.5). The CH340X is full speed, so the
-  D+/D- runs from J1 through U5 to U2 (12.2 and 12.8 mm of track) need no controlled
-  impedance.
+- Four layers: F signals and a GND pour, In1 solid GND, In2 signals, B signals with a +5V pour
+  and a GND pour under the buck. U1 sits at 45 degrees.
+- In2 also carries +5V: a pour east of x 30.6, and one strip from it under U1's north side,
+  between the D6 lane and the D8, MOSI and MISO lanes. The strip joins the CH340X, the left-hand
+  +5V area of B and U1 pin 42 with C7 to the buck's output.
+- Buck (TI SLVSDG7A section 10): U3 and its input caps on B; L1 (3 mm tall) on F, so B stays
+  under the headers' 2.5 mm insulator. SW goes from U3 pin 2 to L1 and to the boot cap C17 on
+  In2; the output caps C18, C19 and C22 sit on B under and beside L1, tied to it by two vias
+  and a B run.
+- USB: D+ and D- run 1.5 to 1.9 mm apart from J1 to U5 and 0.35 mm apart from U5 to U2, 12.2
+  and 12.8 mm of track. The CH340X is full speed (12 Mbit/s), where the pair's impedance does not
+  matter, so the board needs no impedance control.
 
 ## Programming
 
@@ -73,7 +76,7 @@ The schematic is the BOM. Each fitted part carries `Manufacturer`, `MPN` and `LC
 part number when JLC places it, or `hand` when it is soldered by hand (the two pin headers).
 `just bom` writes `build/bom.csv`, one row per value, footprint and MPN.
 
-- Order the bare board as JLC's standard 4-layer 1.6 mm board, without impedance control.
+- Order the bare board as a JLC standard 4-layer 1.6 mm board; it needs no impedance control.
 - JLC parts sit on both sides, so the order is a two-sided Standard assembly.
 
 ## Development
