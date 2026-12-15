@@ -10050,7 +10050,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 52.83 254 90)
+			(at 52.83 253 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10242,7 +10242,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 184.91 101.6 90)
+			(at 184.91 100.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11009,7 +11009,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 284.99 50.8 90)
+			(at 284.99 49.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12642,7 +12642,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 359.92 45.72 90)
+			(at 359.92 44.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13249,7 +13249,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 244.35 190.5 90)
+			(at 244.35 189.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15328,7 +15328,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 391.92 231.14 90)
+			(at 391.92 230.14 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15788,7 +15788,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 359.92 50.8 90)
+			(at 359.92 49.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17209,7 +17209,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 155.45 276.86 90)
+			(at 155.45 275.86 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19026,7 +19026,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 359.92 76.2 90)
+			(at 359.92 75.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19093,7 +19093,7 @@
 		(dnp no)
 		(uuid "bde79833-1bdf-484a-abaa-09214ab65c4d")
 		(property "Reference" "SW1"
-			(at 331.47 134.62 0)
+			(at 330.2 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19330,7 +19330,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 244.35 129.54 90)
+			(at 244.35 128.54 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19408,7 +19408,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 343.66 137.16 90)
+			(at 343.66 136.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20027,7 +20027,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 235.71 101.6 90)
+			(at 235.71 100.6 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20373,7 +20373,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 310.39 226.06 90)
+			(at 310.39 225.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20605,7 +20605,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 359.92 231.14 90)
+			(at 359.92 230.14 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
