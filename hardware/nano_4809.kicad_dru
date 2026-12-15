@@ -1,0 +1,6 @@
+(version 1)
+
+# U2's MSOP-10 has 0.35 mm pads at 0.5 mm pitch: 0.15 mm between them.
+(rule "U2 pad pitch"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U2') && B.memberOfFootprint('U2')")
+	(constraint clearance (min 0.15mm)))
