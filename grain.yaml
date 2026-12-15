@@ -1,4 +1,4 @@
-grain_schema_version: "1.0"
+grain_schema_version: "1.1"
 
 id: "nano-4809"
 name: "Nano 4809"
@@ -25,9 +25,72 @@ related_slices: null
 hardware:
   form_factor: "arduino-nano"
   pcb_layers: 4
+  exceptions:
+    - item: "jlc_side:C1"
+      reason: &two_sided "a 43.2 x 17.8 mm Nano board has no room for every part on F.Cu, so r1 is a two-sided Standard assembly"
+    - item: "jlc_side:C2"
+      reason: *two_sided
+    - item: "jlc_side:C4"
+      reason: *two_sided
+    - item: "jlc_side:C5"
+      reason: *two_sided
+    - item: "jlc_side:C6"
+      reason: *two_sided
+    - item: "jlc_side:C7"
+      reason: *two_sided
+    - item: "jlc_side:C9"
+      reason: *two_sided
+    - item: "jlc_side:C10"
+      reason: *two_sided
+    - item: "jlc_side:C12"
+      reason: *two_sided
+    - item: "jlc_side:C13"
+      reason: *two_sided
+    - item: "jlc_side:C14"
+      reason: *two_sided
+    - item: "jlc_side:C15"
+      reason: *two_sided
+    - item: "jlc_side:C16"
+      reason: *two_sided
+    - item: "jlc_side:C17"
+      reason: *two_sided
+    - item: "jlc_side:C18"
+      reason: *two_sided
+    - item: "jlc_side:C19"
+      reason: *two_sided
+    - item: "jlc_side:C20"
+      reason: *two_sided
+    - item: "jlc_side:C21"
+      reason: *two_sided
+    - item: "jlc_side:C22"
+      reason: *two_sided
+    - item: "jlc_side:D2"
+      reason: *two_sided
+    - item: "jlc_side:F1"
+      reason: *two_sided
+    - item: "jlc_side:R1"
+      reason: *two_sided
+    - item: "jlc_side:R3"
+      reason: *two_sided
+    - item: "jlc_side:R5"
+      reason: *two_sided
+    - item: "jlc_side:R6"
+      reason: *two_sided
+    - item: "jlc_side:R11"
+      reason: *two_sided
+    - item: "jlc_side:R12"
+      reason: *two_sided
+    - item: "jlc_side:R13"
+      reason: *two_sided
+    - item: "jlc_side:R14"
+      reason: *two_sided
+    - item: "jlc_side:U3"
+      reason: *two_sided
+    - item: "jlc_side:U4"
+      reason: *two_sided
 
 firmware: null
 
 metadata:
   tags: ["nano", "atmega4809", "dev-board"]
-  updated: "2026-12-14"
+  updated: "2026-12-15"
