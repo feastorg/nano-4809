@@ -394,7 +394,7 @@
 			)
 		)
 	)
-	(footprint "nano_4809:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+	(footprint "KMLib_Connectors:HRO_TYPE-C-31-M-12"
 		(layer "F.Cu")
 		(uuid "137fcd03-22a4-439e-a6f5-8dc69a4e05ca")
 		(at 61.83 83.01 -90)

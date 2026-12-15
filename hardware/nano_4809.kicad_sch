@@ -17860,7 +17860,7 @@
 				)
 			)
 		)
-		(property "Footprint" "nano_4809:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "KMLib_Connectors:HRO_TYPE-C-31-M-12"
 			(at 35.56 55.88 0)
 			(hide yes)
 			(show_name no)
