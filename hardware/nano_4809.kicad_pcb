@@ -200,7 +200,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/698dfc99-5652-4bf6-bc89-90ee58b769fb")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.86 -0.96)
@@ -435,7 +435,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/945742e2-da1a-4dbb-901a-91883413f9b5")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1 -0.96)
@@ -657,7 +657,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/c14039ff-cb16-4182-8aaf-094196ec2d14")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 3.92 -1.38)
@@ -975,7 +975,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/2f0a1555-3ddf-4462-842f-4c1dbe47d4b7")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.8 37.3)
@@ -1313,7 +1313,7 @@
 		(property ki_fp_filters "Filter* Resonator*")
 		(path "/f4f0ea49-b7a2-47dd-8794-65d78d34aa4d")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2 0.8)
@@ -6124,7 +6124,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/6324dcb0-7eba-4cf8-a672-f2369e170188")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1 -0.96)
@@ -6346,7 +6346,7 @@
 		)
 		(path "/bde79833-1bdf-484a-abaa-09214ab65c4d")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.07 1.57)
@@ -6612,7 +6612,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/3beba4c1-07c5-49b0-a5fb-476eb199fac8")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.86 -0.96)
@@ -6834,7 +6834,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/43fb1133-46d7-401d-ac62-35b6384ce56a")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.8 37.3)
@@ -7173,7 +7173,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/e2df08b0-696f-4af7-a2c0-57da714d2588")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -7277,7 +7277,7 @@
 		(property ki_fp_filters "USB*")
 		(path "/d03bdfeb-09ce-4ed8-adcf-9a75e994b55c")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -4.26 -3.41)
@@ -7773,7 +7773,7 @@
 		(property ki_fp_filters "QFN*1EP*5x5mm*P0.5mm*")
 		(path "/e19c1a61-af02-4bc2-a05f-4593c4966c9d")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 2.61 2.61)
@@ -8368,7 +8368,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/41b59632-779b-49ab-b1da-6264ae8fd8cf")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.495 -0.955)
@@ -8592,7 +8592,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/3ad9243b-5bdd-4814-9637-723320d6a192")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -8796,7 +8796,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b71b95b2-7001-4c24-9a34-1c548ee3828c")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -9002,7 +9002,7 @@
 		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*")
 		(path "/6c787ae4-517f-4a18-b2f7-e8a9442df744")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1.1 1.7)
@@ -9271,7 +9271,7 @@
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/73542ede-f928-4265-8810-34842f81fbbb")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.171267 0.51)
@@ -9475,7 +9475,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e6b9e408-5643-47c0-8425-01ddf0f56b5f")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -9679,7 +9679,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d9465ec9-06ab-4e79-8905-d729a063e243")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -9885,7 +9885,7 @@
 		(property ki_fp_filters "SOT?223*")
 		(path "/693fd143-b738-42f2-b4fa-ad059d91115b")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1.91 3.41)
@@ -10155,7 +10155,7 @@
 		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*")
 		(path "/2e863aad-f67e-4f77-afd3-820dbb60afea")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1.1 -1.7)
@@ -10454,7 +10454,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/b971ee71-02b8-40d5-88ab-bd2c3dc1fbe6")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.29 -1.53)
@@ -10680,7 +10680,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/572f5ecf-8cb3-4ee5-9585-4b58bfe264f0")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -10887,7 +10887,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/c1d4686d-e813-47cf-9d59-d3892f2a800d")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -10993,7 +10993,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/49db5a7d-8bb4-4df4-ac8e-c3e472f0bccb")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -11197,7 +11197,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c5425392-f47d-4d7a-aed8-e098f72a80a0")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -11403,7 +11403,7 @@
 		(property ki_fp_filters "*SSOP*3.9x8.7mm*P0.635mm*")
 		(path "/d5100440-1cbe-4dc0-87c5-d9b175a56ac5")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 2.075 -4.475)
@@ -11831,7 +11831,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/7e9ee8cf-6ccc-4100-a90f-54ef9caa0f04")
 		(sheetname "/")
-		(sheetfile "nano_original.kicad_sch")
+		(sheetfile "nano_4809.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.495 -0.955)
