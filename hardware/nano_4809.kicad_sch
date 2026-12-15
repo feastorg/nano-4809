@@ -6160,19 +6160,6 @@
 		)
 		(uuid "4eb13512-06f6-4685-91cf-6804d07842be")
 	)
-	(text "Power: VIN buck (TPS54202), USB path, 3.3 V"
-		(exclude_from_sim no)
-		(at 15.24 214.63 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-				(thickness 0.508)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "51e926e4-4467-401c-a458-103bd2b54b4c")
-	)
 	(text "A4/SDA on PF2 and PA2, A5/SCL on PF3 and PA3,\nas on the Nano Every: firmware leaves one of each\npair an input."
 		(exclude_from_sim no)
 		(at 17.78 185.42 0)
@@ -6194,6 +6181,19 @@
 			(justify left bottom)
 		)
 		(uuid "5a01da1f-48fb-47eb-a22d-bab0e3ba3872")
+	)
+	(text "Power: VIN buck (TPS54202H), USB path, 3.3 V"
+		(exclude_from_sim no)
+		(at 15.24 214.63 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "6394b9ee-a675-49ea-86db-fba3d5b2909d")
 	)
 	(text "UPDI pads for the one-time bootloader flash."
 		(exclude_from_sim no)
