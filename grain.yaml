@@ -24,7 +24,7 @@ related_slices: null
 
 hardware:
   form_factor: "arduino-nano"
-  pcb_layers: 2
+  pcb_layers: 4
 
 firmware: null
 
