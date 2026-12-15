@@ -7,7 +7,7 @@ set dotenv-load := false
 kicad_cli := env("KICAD_CLI", "kicad-cli")
 
 # The KiCad project in hardware/
-board := "nano_every"
+board := "nano_4809"
 
 # Show available recipes
 default:

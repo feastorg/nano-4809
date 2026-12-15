@@ -8,7 +8,7 @@ category: "module"
 summary: "Nano-format ATmega4809 development board, pin-compatible with the Arduino Nano Every (in design)."
 
 version:
-  hardware: null
+  hardware: "r1"
 
 license:
   hardware: "CERN-OHL-S-2.0"
@@ -30,4 +30,4 @@ firmware: null
 
 metadata:
   tags: ["nano", "atmega4809", "dev-board"]
-  updated: "2026-12-13"
+  updated: "2026-12-14"
