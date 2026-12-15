@@ -3186,6 +3186,257 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_3_Bridged12"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_3_Bridged12"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Solder Jumper SPDT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged12*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.016) (xy -1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 0.508)
+					(end -0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.508 1.016)
+					(end 0.508 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MCU_Microchip_ATmega:ATmega4809-A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5944,6 +6195,17 @@
 		)
 		(uuid "7424a84b-8703-49da-b356-e9e4a509e8c9")
 	)
+	(text "JP1 picks the auto-reset source: 1-2 (DTR#, bridged) as built;\ncut 1-2 and bridge 2-3 for RTS# if DTR# fails on the bench."
+		(exclude_from_sim no)
+		(at 292.1 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8126f02a-5c2f-4668-b6bd-b4d34b2d202a")
+	)
 	(text "VIN 7 to 21 V. VOUT = 0.596 V x (1 + R11/R12) = 4.95 V (TI SLVSD26C eq. 7).\nUVLO by R13/R14: on at 6.4 V (6.9 V worst case), off at 5.9 V (eq. 1, 2).\nL1 10 uH: ripple 0.76 A p-p at 21 V in; peak 1.38 A at a 1 A load.\nD7 (22 V standoff, 24.4 V min breakdown) clamps hot-plug ringing on the ceramic\ninput caps, which could otherwise reach twice VIN, past U3's 30 V maximum."
 		(exclude_from_sim no)
 		(at 20.32 270.51 0)
@@ -5967,17 +6229,6 @@
 			(justify left bottom)
 		)
 		(uuid "c38034a6-2dac-4640-876a-ccfe2034f2c0")
-	)
-	(text "Auto-reset: DTR# falls, C10 pulls RESET low; D6 clamps the rising\nedge to +5V. C11 is 10n, not the Every's 100n, so the DTR\nstep still takes RESET below 0.3 VDD."
-		(exclude_from_sim no)
-		(at 226.06 160.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c7bb8acf-f160-47cf-b9d2-fd015b03029f")
 	)
 	(text "R5 (pin 6 to pin 5) selects\npush-pull DTR# on pin 6\n(WCH CH340DS1 V3C, 5.3)."
 		(exclude_from_sim no)
@@ -6038,6 +6289,17 @@
 		)
 		(uuid "f5332051-9e90-489c-885a-678d8143d662")
 	)
+	(text "Auto-reset: DTR# (or RTS#, JP1) falls, C10 pulls RESET low; D6 clamps the rising\nedge to +5V. C11 is 10n, not the Every's 100n, so the DTR\nstep still takes RESET below 0.3 VDD."
+		(exclude_from_sim no)
+		(at 226.06 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc2bc5dc-f4cb-4cd6-bef1-b8d6d58d8da8")
+	)
 	(junction
 		(at 182.88 236.22)
 		(diameter 0)
@@ -6057,10 +6319,6 @@
 	(no_connect
 		(at 50.8 71.12)
 		(uuid "4d27b06c-ae57-4f6a-9c6c-0bfd45f8252e")
-	)
-	(no_connect
-		(at 208.28 63.5)
-		(uuid "537a061c-7856-4875-892e-b431c9b598fe")
 	)
 	(no_connect
 		(at 132.08 142.24)
@@ -7006,6 +7264,16 @@
 	)
 	(wire
 		(pts
+			(xy 276.86 186.69) (xy 276.86 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77e2caf4-603e-4981-8cfe-8fad7495e9ca")
+	)
+	(wire
+		(pts
 			(xy 370.84 53.34) (xy 363.22 53.34)
 		)
 		(stroke
@@ -7476,6 +7744,16 @@
 	)
 	(wire
 		(pts
+			(xy 281.94 182.88) (xy 287.02 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abd6a59c-b8e6-48b9-bac3-ccc37980e109")
+	)
+	(wire
+		(pts
 			(xy 101.6 142.24) (xy 96.52 142.24)
 		)
 		(stroke
@@ -7816,6 +8094,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 63.5) (xy 210.82 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dab085d7-e05e-461b-b1d2-1f8efe0817fc")
+	)
+	(wire
+		(pts
 			(xy 252.73 129.54) (xy 247.65 129.54)
 		)
 		(stroke
@@ -7936,6 +8224,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 182.88) (xy 266.7 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2280f65-3d1b-4461-a5cd-1ebda6681d67")
+	)
+	(wire
+		(pts
 			(xy 370.84 71.12) (xy 363.22 71.12)
 		)
 		(stroke
@@ -8053,6 +8351,16 @@
 			(justify right bottom)
 		)
 		(uuid "01b67fe9-dde7-44a9-bc44-be2d74b96abe")
+	)
+	(label "AUTORST"
+		(at 276.86 191.77 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "02fd74f0-7481-4740-ad48-5dc0d17c44da")
 	)
 	(label "MCU_RX"
 		(at 210.82 43.18 0)
@@ -8343,6 +8651,16 @@
 			(justify left bottom)
 		)
 		(uuid "3cf4265e-b442-4b45-97dd-2ed2b91ab39d")
+	)
+	(label "AUTORST"
+		(at 279.4 130.81 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d5693d2-c962-49a5-995c-0648764f081c")
 	)
 	(label "D11/MOSI"
 		(at 96.52 154.94 180)
@@ -8654,6 +8972,16 @@
 		)
 		(uuid "80819538-c09a-47bb-a617-f25fc0c4ed32")
 	)
+	(label "RTS"
+		(at 210.82 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "84154c1b-883f-4893-a537-9a906e9fafdd")
+	)
 	(label "LED_L"
 		(at 265.43 190.5 0)
 		(effects
@@ -8764,6 +9092,16 @@
 		)
 		(uuid "99733c06-e503-4c8b-b1d1-abd7fffc8e9e")
 	)
+	(label "DTR"
+		(at 266.7 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9a00b8fc-4e7f-4d52-bd19-119b6b32bd2c")
+	)
 	(label "D8"
 		(at 96.52 162.56 180)
 		(effects
@@ -8813,6 +9151,16 @@
 			(justify right bottom)
 		)
 		(uuid "9f062d28-5b65-4900-bd4a-dadf4187f183")
+	)
+	(label "RTS"
+		(at 287.02 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1268eba-4da0-4c00-a3fb-8f6220931427")
 	)
 	(label "A6"
 		(at 96.52 180.34 180)
@@ -8933,16 +9281,6 @@
 			(justify left bottom)
 		)
 		(uuid "b58226cd-6b48-42a2-9ef7-fe0964c0c76c")
-	)
-	(label "DTR"
-		(at 279.4 130.81 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b781d5b6-8b0c-40b3-ad67-2acf1d90ea79")
 	)
 	(label "VIN"
 		(at 15.24 227.33 90)
@@ -16262,6 +16600,88 @@
 			(project "nano_4809"
 				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
 					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 276.86 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "978cc977-fe32-4ddc-b4a4-53974e8940dd")
+		(property "Reference" "JP1"
+			(at 276.86 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DTR#/RTS#"
+			(at 276.86 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm_NumberLabels"
+			(at 276.86 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 276.86 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 276.86 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7fe840ed-c8f5-4c5d-aec8-1369c2889ae2")
+		)
+		(pin "2"
+			(uuid "87fc19ae-985f-4a0e-9f22-755f808cd7a9")
+		)
+		(pin "3"
+			(uuid "2fbbe172-4fdf-4bdd-96e2-955efd4453c3")
+		)
+		(instances
+			(project "nano_4809"
+				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
+					(reference "JP1")
 					(unit 1)
 				)
 			)

@@ -22,6 +22,9 @@ fails DRC on schematic parity. The remaining work is in the
   RSTPINCFG): the factory value is GPIO.
 - Auto-reset: the CH340X's pin 6 is DTR# when R5 joins it to pin 5 (WCH CH340DS1 V3C, 5.3).
   DTR# falling pulls RESET low through C10; D6 clamps the rising edge to +5V.
+- JP1 picks the auto-reset source and ships bridged 1-2 (DTR#). Bench-check auto-reset on the
+  first boards. If DTR# does not reset the board, cut the 1-2 trace and bridge 2-3, which takes
+  RTS# (pin 4) instead.
 
 ## Power
 
