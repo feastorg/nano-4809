@@ -1,0 +1,14 @@
+(version 1)
+
+# U2's MSOP-10 has 0.35 mm pads at 0.5 mm pitch: 0.15 mm between them.
+(rule "U2 pad pitch"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U2') && B.memberOfFootprint('U2')")
+	(constraint clearance (min 0.15mm)))
+
+# U1's decoupling caps sit on its supply pins round the 45-degree TQFP-48: C3 (pins
+# 14/15, F) inside U1's courtyard, C9 (pins 28/29, now on B) beside it. Only these two pairs
+# may overlap U1's courtyard.
+(rule "U1 decoupling caps"
+	(severity ignore)
+	(condition "(A.Reference == 'U1' && (B.Reference == 'C3' || B.Reference == 'C9')) || (B.Reference == 'U1' && (A.Reference == 'C3' || A.Reference == 'C9'))")
+	(constraint courtyard_clearance (min 0mm)))

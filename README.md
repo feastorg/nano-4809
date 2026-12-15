@@ -1,15 +1,31 @@
 # nano-4809
 
 A Nano-format ATmega4809 development board with the Arduino Nano Every's pin map:
-ATmega4809-AU (TQFP-48), CH340X USB-UART on USB-C, TPS54202 buck from VIN.
-
-**In design.** The schematic in [`hardware/`](hardware/) is the 4809 circuit; the board is still
-nano-328p's layout and is laid out again in
-[#3](https://github.com/feastorg/nano-4809/issues/3). Until then `just check` passes ERC and
-fails DRC on schematic parity. The remaining work is in the
-[open issues](https://github.com/feastorg/nano-4809/issues).
+ATmega4809-AU (TQFP-48), CH340X USB-UART on USB-C, TPS54202 buck from VIN. 43.18 × 17.78 mm,
+four layers, parts on both sides.
 
 **Board:** KiCad project in [`hardware/`](hardware/) · details in [`grain.yaml`](grain.yaml)
+
+## Status
+
+- Revision: r1, laid out and routed, not yet ordered. `just check` passes ERC and DRC (with
+  schematic parity).
+- Known issues and the remaining work: [open issues](https://github.com/feastorg/nano-4809/issues).
+
+## Layout
+
+- Four layers: F signals and a GND pour, In1 solid GND, In2 signals, B signals with a +5V pour
+  and a GND pour under the buck. U1 sits at 45 degrees.
+- In2 also carries +5V: a pour east of x 30.6, and one strip from it under U1's north side,
+  between the D6 lane and the D8, MOSI and MISO lanes. The strip joins the CH340X, the left-hand
+  +5V area of B and U1 pin 42 with C7 to the buck's output.
+- Buck (TI SLVSDG7A section 10): U3 and its input caps on B; L1 (3 mm tall) on F, so B stays
+  under the headers' 2.5 mm insulator. SW goes from U3 pin 2 to L1 and to the boot cap C17 on
+  In2; the output caps C18, C19 and C22 sit on B under and beside L1, tied to it by two vias
+  and a B run.
+- USB: D+ and D- run 1.5 to 1.9 mm apart from J1 to U5 and 0.35 mm apart from U5 to U2, 12.2
+  and 12.8 mm of track. The CH340X is full speed (12 Mbit/s), where the pair's impedance does not
+  matter, so the board needs no impedance control.
 
 ## Programming
 
@@ -20,6 +36,9 @@ fails DRC on schematic parity. The remaining work is in the
 - The bootloader goes on once, over UPDI, through the pads TP1 (UPDI, through R6 470R), TP2
   (+5V) and TP3 (GND). That step must also set the reset pin to RESET (fuse SYSCFG0
   RSTPINCFG): the factory value is GPIO.
+- The test pads are 1.0 mm round pads on F, by the reset circuit, in a triangle for pogo pins.
+  Centres in mm from the board's top-left corner (the USB end, J2 along the top): TP1 (30.6,
+  4.6), TP2 (31.6, 6.4), TP3 (32.6, 4.6).
 - Auto-reset: the CH340X's pin 6 is DTR# when R5 joins it to pin 5 (WCH CH340DS1 V3C, 5.3).
   DTR# falling pulls RESET low through C10; D6 clamps the rising edge to +5V.
 - JP1 picks the auto-reset source and ships bridged 1-2 (DTR#). Bench-check auto-reset on the
@@ -56,6 +75,9 @@ Check these on the first boards; both hold for the genuine Nano Every too:
 The schematic is the BOM. Each fitted part carries `Manufacturer`, `MPN` and `LCSC`: a JLC/LCSC
 part number when JLC places it, or `hand` when it is soldered by hand (the two pin headers).
 `just bom` writes `build/bom.csv`, one row per value, footprint and MPN.
+
+- Order the bare board as a JLC standard 4-layer 1.6 mm board; it needs no impedance control.
+- JLC parts sit on both sides, so the order is a two-sided Standard assembly.
 
 ## Development
 
