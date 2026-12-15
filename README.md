@@ -79,9 +79,44 @@ part number when JLC places it, or `hand` when it is soldered by hand (the two p
 - Order the bare board as a JLC standard 4-layer 1.6 mm board; it needs no impedance control.
 - JLC parts sit on both sides, so the order is a two-sided Standard assembly.
 
+## Before ordering
+
+The pre-fab checklist and how to order from JLC are in bread-infra's
+[jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
+
+- [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
+
+On the board files as merged by PR #11, 2026-12-15, with bread-infra v1.21.4:
+
+1. Build and order sheet: waits for main's build of PR #11. The PR's own run,
+   [49638414033](https://github.com/feastorg/nano-4809/actions/runs/49638414033), passed every job,
+   and its order sheet reads `DO NOT ORDER` for one reason only: the stamp is `PR-11`, not a
+   commit. 4 layers, 1.6 mm, lead-free HASL, green and white, 1 oz outer and inner, Standard
+   assembly on both sides, 52 parts JLC places on 36 BOM lines, 2 parts by hand.
+2. BOM: passed. `validate_board.py --prefab`: 54 fitted parts (52 SMD), 0 not ready to order.
+   `jlc_align.py check`: 52 JLC parts, 35 C-numbers, 7 with a correction (U1 to U5 at 270
+   degrees, J1's origin 1.571 mm off, D2's 0.477 mm off), residual 0.24 mm or less. In JLC's
+   placement preview, D1, D4 and D5 show JLC's pin-1 mark on the other terminal: a numbering
+   difference, so do not rotate them. D2's big body must sit on its big pad, pad 1, on +5V. The
+   hand list is J2 and J3, PRPC015SAAN-RC.
+3. DRC and ERC: passed. All severities: 0 errors, 0 unconnected, 0 parity; DRC's 7 warnings are
+   silk_edge_clearance, J1's, J2's and J3's silkscreen clipped at the board edge, and ERC has none.
+4. Case and outline: does not apply. A Grain has no case format.
+5. Footprints: not done. No footprint has been compared with its maker's land pattern yet. The JLC
+   parts' pads match JLC's own footprints (`jlc_align.py`, above).
+6. Silkscreen: not done. D7's cathode mark is on pad 1, its cathode, on VIN; the other parts'
+   polarity and pin-1 marks have not been checked against the schematic.
+7. Open issues: not passed. #4 (live JLC stock for every part) affects the order; #1
+   (architecture) and #7 (board entry and bootloader) are open too.
+8. Renders: wait for sign-off of main's build on the board's site.
+
 ## Development
 
-`just check` runs ERC and DRC (with schematic parity) on the board and fails on any error.
+`just check` runs ERC and DRC (with schematic parity) on the board with kicad-cli and fails on any
+error; it is the quick local gate. `hardware/Makefile` is bread-infra's KiBot build, which CI
+runs: `make -C hardware erc`, `drc`, `sch_fab` and `pcb_fab` need KiBot and, for `pcb_fab`, a
+bread-infra clone (`INFRA=`). On every pull request the Docs Pipeline runs bread-infra's manifest
+and board validators, KiBot's ERC, DRC and fabrication outputs, and the `ok` gate over them.
 
 ## References
 
