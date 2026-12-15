@@ -79,9 +79,24 @@ part number when JLC places it, or `hand` when it is soldered by hand (the two p
 - Order the bare board as a JLC standard 4-layer 1.6 mm board; it needs no impedance control.
 - JLC parts sit on both sides, so the order is a two-sided Standard assembly.
 
+## Before ordering
+
+The pre-fab checklist and how to order from JLC are in bread-infra's
+[jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
+
+- [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
+
+Not yet run: the Docs Pipeline's Fab job stops at `jlc_align.py check`, since 24 of the board's
+C-numbers have no placement row in bread-infra yet, and validate-board cannot resolve J1's
+footprint in the board's own library, `nano_4809.pretty`.
+
 ## Development
 
-`just check` runs ERC and DRC (with schematic parity) on the board and fails on any error.
+`just check` runs ERC and DRC (with schematic parity) on the board with kicad-cli and fails on any
+error; it is the quick local gate. `hardware/Makefile` is bread-infra's KiBot build, which CI
+runs: `make -C hardware erc`, `drc`, `sch_fab` and `pcb_fab` need KiBot and, for `pcb_fab`, a
+bread-infra clone (`INFRA=`). On every pull request the Docs Pipeline runs bread-infra's manifest
+and board validators, KiBot's ERC, DRC and fabrication outputs, and the `ok` gate over them.
 
 ## References
 
