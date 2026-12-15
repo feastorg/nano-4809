@@ -25,9 +25,10 @@ fails DRC on schematic parity. The remaining work is in the
 
 ## Power
 
-- VIN, 6.5 to 12 V: U3 (TPS54202) makes +5V. R13/R14 hold it off below about 6 V. Keep VIN at
-  12 V or below: C15 is a 25 V tantalum, surge-derated to 50 % on a hot-plugged input, as on
-  nano-328p.
+- VIN, 7 to 21 V, as on the Nano Every: U3 (TPS54202, 28 V maximum operating) makes +5V.
+  R13/R14 start it at 6.4 V (6.9 V worst case) and stop it at 5.9 V. Every part on VIN is rated
+  50 V (C14, C15, C16, R13) or more, and D7 (SMAJ22A) clamps the ringing of a hot-plugged supply
+  on the ceramic input caps. VIN has no reverse-polarity protection, as on nano-328p.
 - USB: VBUS through F1 (500 mA PTC) and D2 (Schottky) to +5V. The buck's 4.95 V sits above the
   USB path, so D2 is off when both are present.
 - U4 (AP2112K-3.3) feeds the header's 3V3 pin from +5V.

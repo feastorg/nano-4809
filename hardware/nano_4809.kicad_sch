@@ -2751,6 +2751,160 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:SMAJ22A"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMAJ22A"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SMA"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "400W unidirectional Transient Voltage Suppressor, 22.0Vr, SMA(DO-214AC)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "unidirectional diode TVS voltage suppressor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SMA*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMAJ22A_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SMAJ22A_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Interface_USB:CH340X"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5707,17 +5861,6 @@
 		)
 		(uuid "b1b016be-4f78-403a-a89b-c8dd41ae6506")
 	)
-	(text "VOUT = 0.596 V x (1 + R11/R12) = 4.95 V (TI SLVSD26C eq. 7).\nUVLO by R13/R14: on at 6.4 V, off at 5.9 V (eq. 1, 2).\nL1 10 uH: ripple 0.58 A p-p at 12 V in, 1 A load.\nVIN 6.5 to 12 V: C15 is a 25 V tantalum, as on nano-328p."
-		(exclude_from_sim no)
-		(at 20.32 266.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "11b076b1-9344-4bfb-a0b2-8f514afdc83d")
-	)
 	(text "ATmega4809 (TQFP-48), Nano Every pin map"
 		(exclude_from_sim no)
 		(at 15.24 119.38 0)
@@ -5800,6 +5943,17 @@
 			(justify left bottom)
 		)
 		(uuid "7424a84b-8703-49da-b356-e9e4a509e8c9")
+	)
+	(text "VIN 7 to 21 V. VOUT = 0.596 V x (1 + R11/R12) = 4.95 V (TI SLVSD26C eq. 7).\nUVLO by R13/R14: on at 6.4 V (6.9 V worst case), off at 5.9 V (eq. 1, 2).\nL1 10 uH: ripple 0.76 A p-p at 21 V in; peak 1.38 A at a 1 A load.\nD7 (22 V standoff, 24.4 V min breakdown) clamps hot-plug ringing on the ceramic\ninput caps, which could otherwise reach twice VIN, past U3's 30 V maximum."
+		(exclude_from_sim no)
+		(at 20.32 270.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3526035-eb2b-422a-a84b-13dc7ffd6b4b")
 	)
 	(text "USB-UART (CH340X, 5 V)"
 		(exclude_from_sim no)
@@ -6669,6 +6823,16 @@
 			(type default)
 		)
 		(uuid "6120cf71-75ab-4faf-8a7d-4af4cb0b5d0e")
+	)
+	(wire
+		(pts
+			(xy 44.45 254) (xy 49.53 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63fe0869-e813-45e9-8e3e-2b51e48d07bc")
 	)
 	(wire
 		(pts
@@ -7719,6 +7883,16 @@
 			(type default)
 		)
 		(uuid "ea43ae02-978c-4e9a-b7ce-56d4e9944e7a")
+	)
+	(wire
+		(pts
+			(xy 36.83 254) (xy 31.75 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaa61f2c-ebf4-46e0-b58f-300870a0382c")
 	)
 	(wire
 		(pts
@@ -8830,6 +9004,16 @@
 		)
 		(uuid "bf865a26-f98f-4857-8d43-9aec83e2f3c5")
 	)
+	(label "VIN"
+		(at 31.75 254 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bfaaa8f4-a590-464a-9a09-c0b9efe0dd32")
+	)
 	(label "UPDI_TP"
 		(at 358.14 143.51 270)
 		(effects
@@ -9500,6 +9684,84 @@
 			(project "nano_4809"
 				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
 					(reference "#PWR003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 49.53 254 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "0648ae99-a4e7-40f8-9c57-8f01755d5e71")
+		(property "Reference" "#PWR063"
+			(at 49.53 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 52.83 254 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 49.53 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b85d8db8-22c1-4e8c-89e4-48d0d2d7f21b")
+		)
+		(instances
+			(project "nano_4809"
+				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -16774,7 +17036,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 15.24 233.68 0)
 		(unit 1)
 		(body_style 1)
@@ -16795,7 +17057,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u 25V"
+		(property "Value" "10u 50V X5R"
 			(at 17.78 234.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16806,7 +17068,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 15.24 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16828,7 +17090,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "Unpolarized capacitor"
 			(at 15.24 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16839,7 +17101,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Kyocera AVX"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 15.24 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16850,7 +17112,7 @@
 				)
 			)
 		)
-		(property "MPN" "TAJA475K025RNJ"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 15.24 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16861,7 +17123,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7189"
+		(property "LCSC" "C13585"
 			(at 15.24 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -17775,6 +18037,118 @@
 			(project "nano_4809"
 				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
 					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SMAJ22A")
+		(at 40.64 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7f1024d-0960-4e5e-a6e4-ea9f1ebcdc3d")
+		(property "Reference" "D7"
+			(at 40.64 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMAJ22A"
+			(at 40.64 256.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "400W unidirectional Transient Voltage Suppressor, 22.0Vr, SMA(DO-214AC)"
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMAJ22A"
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C148220"
+			(at 40.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa1ba5a0-b35e-4d5a-b287-85fb05442afd")
+		)
+		(pin "2"
+			(uuid "0c7b5398-7711-4575-a2ca-2f4b2a0f54f3")
+		)
+		(instances
+			(project "nano_4809"
+				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
+					(reference "D7")
 					(unit 1)
 				)
 			)
