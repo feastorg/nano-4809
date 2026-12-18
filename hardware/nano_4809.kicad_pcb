@@ -4306,7 +4306,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn.sparkfun.com/assets/5/0/a/8/5/CH340DS1.PDF"
+		(property "Datasheet" "https://www.wch-ic.com/downloads/CH340DS1_PDF.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13216,7 +13216,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps54202h.pdf"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
