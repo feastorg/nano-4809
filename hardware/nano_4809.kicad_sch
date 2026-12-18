@@ -6253,7 +6253,7 @@
 		)
 		(uuid "dbc51802-6b02-4a85-9f0e-91aeb8a38b6b")
 	)
-	(text "C3 at VDD pin 14; C4 + C7 at VDD pin 42;\nC9 at AVDD pin 28; C8 at AREF (PD7, pin 27)."
+	(text "C3 at VDD pin 14; C7 at VDD pin 42; C9 at AVDD pin 28,\nC4 (4.7u bulk) beside C9; C8 at the AREF header pin (J3.13)."
 		(exclude_from_sim no)
 		(at 17.78 175.26 0)
 		(effects
