@@ -16,6 +16,8 @@ four layers, parts on both sides.
 
 - Four layers: F signals and a GND pour, In1 solid GND, In2 signals, B signals with a +5V pour
   and a GND pour under the buck. U1 sits at 45 degrees.
+- The GND and +5V pours join SMD pads solid and through-hole pads (the J2 and J3 pins) through
+  thermal reliefs, so the headers hand-solder.
 - In2 also carries +5V: a pour east of x 30.6, and one strip from it under U1's north side,
   between the D6 lane and the D8, MOSI and MISO lanes. The strip joins the CH340X, the left-hand
   +5V area of B and U1 pin 42 with C7 to the buck's output.
@@ -33,6 +35,10 @@ four layers, parts on both sides.
   Every. Uploads use an Optiboot bootloader on that port through MegaCoreX with the Nano Every
   pin numbering; the stock "Arduino Nano Every" board entry expects the Every's SAMD11 bridge
   and does not work.
+- The TX and RX LEDs show the bridge's side of the link, as on nano-328p and Arduino's boards.
+  D4 (red, TX) sits on MCU_RX and lights while the CH340X sends to the MCU; D3 (green, RX) sits
+  on MCU_TX and lights while the MCU sends to the CH340X. D5 (yellow) is L on D13, D1 (green)
+  is power.
 - The bootloader goes on once, over UPDI, through the pads TP1 (UPDI, through R6 470R), TP2
   (+5V) and TP3 (GND). That step must also set the reset pin to RESET (fuse SYSCFG0
   RSTPINCFG): the factory value is GPIO.
@@ -52,8 +58,12 @@ four layers, parts on both sides.
   (TI SLVSDG7A eq. 1 and 2).
 - Ratings on VIN: U3 28 V operating and 30 V absolute maximum; C14, C15, C16 and R13 50 V. D7
   (SMAJ22A, 22 V standoff) clamps the ringing of a hot-plugged supply on the ceramic input caps.
-  It is not a surge protector: its 35.5 V clamp at 11.3 A is past U3's 30 V maximum. VIN has no
-  reverse-polarity protection, as on nano-328p.
+  It is not a surge protector: its 35.5 V clamp at 11.3 A is past U3's 30 V maximum.
+- VIN has no reverse-polarity protection, as on nano-328p. A reversed supply forward-biases D7
+  and can destroy it.
+- On USB power alone, U3's high-side body diode back-feeds about 4 V from +5V onto the VIN
+  header pin. U3 stays off (EN starts it at 5.9 V), so this is harmless, and the genuine Nano
+  Every does the same.
 - USB: VBUS through F1 (500 mA PTC) and D2 (Schottky) to +5V. The buck's output (4.74 to
   5.16 V) and the USB path can both feed +5V at once, which is harmless: D2 keeps +5V out of
   VBUS.
@@ -87,6 +97,10 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 - [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
 
 The box stays unticked: check 7 waits on #4, live JLC stock checked at order time.
+
+The board files after d10530a (pin labels, thermal reliefs, and the via, track and silkscreen
+fixes of 2026-12-17) supersede it: check 1 waits for main's build of them, and the checks below
+are re-run on that build. The record below is d10530a's.
 
 On the board files as merged by PR #12, 2026-12-15, with bread-infra v1.21.4:
 

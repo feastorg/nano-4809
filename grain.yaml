@@ -2,10 +2,10 @@ grain_schema_version: "1.1"
 
 id: "nano-4809"
 name: "Nano 4809"
-status: "concept"
+status: "prototype"
 category: "module"
 
-summary: "Nano-format ATmega4809 development board, pin-compatible with the Arduino Nano Every (in design)."
+summary: "Nano-format ATmega4809 development board, pin-compatible with the Arduino Nano Every."
 
 version:
   hardware: "r1"
@@ -93,4 +93,4 @@ firmware: null
 
 metadata:
   tags: ["nano", "atmega4809", "dev-board"]
-  updated: "2026-12-15"
+  updated: "2026-12-17"

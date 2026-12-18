@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "nano-4809")
-		(date "2026-12-14")
+		(date "2026-12-17")
 		(rev "r1")
 	)
 	(lib_symbols
@@ -4417,102 +4417,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:Fiducial"
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "FID"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Fiducial"
-				(at 0 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Fiducial Marker"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "fiducial marker"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Fiducial*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Fiducial_0_1"
-				(circle
-					(center 0 0)
-					(radius 1.27)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Power_Protection:USBLC6-2SC6"
 			(pin_names
 				(hide yes)
@@ -6253,7 +6157,7 @@
 		)
 		(uuid "dbc51802-6b02-4a85-9f0e-91aeb8a38b6b")
 	)
-	(text "C3 at VDD pin 14; C4 + C7 at VDD pin 42;\nC9 at AVDD pin 28; C8 at AREF (PD7, pin 27)."
+	(text "C3 at VDD pin 14; C7 at VDD pin 42; C9 at AVDD pin 28,\nC4 (4.7u bulk) beside C9; C8 at the AREF header pin (J3.13)."
 		(exclude_from_sim no)
 		(at 17.78 175.26 0)
 		(effects
@@ -6311,6 +6215,12 @@
 			(justify left bottom)
 		)
 		(uuid "fc2bc5dc-f4cb-4cd6-bef1-b8d6d58d8da8")
+	)
+	(junction
+		(at 116.84 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8881c06e-eb61-457c-9fa9-2f86e6deab10")
 	)
 	(junction
 		(at 182.88 236.22)
@@ -8016,7 +7926,7 @@
 	)
 	(wire
 		(pts
-			(xy 304.8 265.43) (xy 304.8 267.97)
+			(xy 254 265.43) (xy 254 267.97)
 		)
 		(stroke
 			(width 0)
@@ -8106,7 +8016,7 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 265.43) (xy 322.58 267.97)
+			(xy 271.78 265.43) (xy 271.78 267.97)
 		)
 		(stroke
 			(width 0)
@@ -8514,7 +8424,7 @@
 		)
 		(uuid "16f0b26c-858c-45b3-8e6b-86ac1162b3f9")
 	)
-	(label "LED_TX"
+	(label "LED_RX"
 		(at 163.83 101.6 180)
 		(effects
 			(font
@@ -8644,7 +8554,7 @@
 		)
 		(uuid "33f5a28d-f996-4064-802e-2265ff90327b")
 	)
-	(label "LED_RX"
+	(label "LED_TX"
 		(at 214.63 101.6 180)
 		(effects
 			(font
@@ -9054,7 +8964,7 @@
 		)
 		(uuid "89aa2891-4abd-47c3-b06c-3e15f3135001")
 	)
-	(label "LED_RX"
+	(label "LED_TX"
 		(at 203.2 100.33 270)
 		(effects
 			(font
@@ -9264,7 +9174,7 @@
 		)
 		(uuid "ae7a2f2b-eec9-4d0c-a51f-284b9bf7d239")
 	)
-	(label "LED_TX"
+	(label "LED_RX"
 		(at 152.4 100.33 270)
 		(effects
 			(font
@@ -12239,79 +12149,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:Fiducial")
-		(at 378.46 273.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "3042be97-65b6-4473-a5dc-9860b5942a8e")
-		(property "Reference" "FID3"
-			(at 378.46 267.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 378.46 269.875 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Fiducial:Fiducial_0.75mm_Mask1.5mm"
-			(at 378.46 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 378.46 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Fiducial Marker"
-			(at 378.46 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "nano_4809"
-				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "FID3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 40.64 157.48 0)
 		(unit 1)
@@ -12560,7 +12397,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Red_TX"
+		(property "Value" "LED_Green_RX"
 			(at 172.72 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12603,7 +12440,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Foshan NationStar"
+		(property "Manufacturer" "Hubei KENTO Elec"
 			(at 172.72 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12614,7 +12451,7 @@
 				)
 			)
 		)
-		(property "MPN" "NCD0805R1"
+		(property "MPN" "KT-0805G"
 			(at 172.72 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12625,7 +12462,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C84256"
+		(property "LCSC" "C2297"
 			(at 172.72 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -13294,79 +13131,6 @@
 			(project "nano_4809"
 				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
 					(reference "#PWR048")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:Fiducial")
-		(at 353.06 273.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "4dac05d2-8b9b-4170-a1c8-bc683a3fb966")
-		(property "Reference" "FID1"
-			(at 353.06 267.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 353.06 269.875 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Fiducial:Fiducial_0.75mm_Mask1.5mm"
-			(at 353.06 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 353.06 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Fiducial Marker"
-			(at 353.06 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "nano_4809"
-				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "FID1")
 					(unit 1)
 				)
 			)
@@ -14367,79 +14131,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:Fiducial")
-		(at 365.76 273.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "685efc38-969a-4101-ae6e-225a15460e3c")
-		(property "Reference" "FID2"
-			(at 365.76 267.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 365.76 269.875 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Fiducial:Fiducial_0.75mm_Mask1.5mm"
-			(at 365.76 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 365.76 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Fiducial Marker"
-			(at 365.76 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "nano_4809"
-				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "FID2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED")
 		(at 223.52 101.6 0)
 		(unit 1)
@@ -14460,7 +14151,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Green_RX"
+		(property "Value" "LED_Red_TX"
 			(at 223.52 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14503,7 +14194,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO Elec"
+		(property "Manufacturer" "Foshan NationStar"
 			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -14514,7 +14205,7 @@
 				)
 			)
 		)
-		(property "MPN" "KT-0805G"
+		(property "MPN" "NCD0805R1"
 			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -14525,7 +14216,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2297"
+		(property "LCSC" "C84256"
 			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -15089,7 +14780,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn.sparkfun.com/assets/5/0/a/8/5/CH340DS1.PDF"
+		(property "Datasheet" "https://www.wch-ic.com/downloads/CH340DS1_PDF.html"
 			(at 198.12 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -15836,7 +15527,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 322.58 267.97 0)
+		(at 271.78 267.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15846,7 +15537,7 @@
 		(dnp no)
 		(uuid "8153cb64-bd62-4665-901d-7dd6b03decf5")
 		(property "Reference" "#PWR062"
-			(at 322.58 267.97 0)
+			(at 271.78 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15857,7 +15548,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 322.58 272.27 0)
+			(at 271.78 272.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15867,7 +15558,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 322.58 267.97 0)
+			(at 271.78 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15878,7 +15569,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 322.58 267.97 0)
+			(at 271.78 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15889,7 +15580,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 322.58 267.97 0)
+			(at 271.78 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16068,7 +15759,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 304.8 267.97 180)
+		(at 254 267.97 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16078,7 +15769,7 @@
 		(dnp no)
 		(uuid "8b6f5e12-8e61-4b77-862c-931b2740d8fb")
 		(property "Reference" "#PWR061"
-			(at 304.8 267.97 0)
+			(at 254 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16089,7 +15780,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 304.8 272.27 0)
+			(at 254 272.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16099,7 +15790,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 304.8 267.97 0)
+			(at 254 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16110,7 +15801,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 267.97 0)
+			(at 254 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16121,7 +15812,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 304.8 267.97 0)
+			(at 254 267.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18295,7 +17986,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps54202h.pdf"
 			(at 114.3 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -18379,7 +18070,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 322.58 265.43 0)
+		(at 271.78 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18389,7 +18080,7 @@
 		(dnp no)
 		(uuid "b38ac719-d3f5-4e76-b436-b85057e7fdca")
 		(property "Reference" "#FLG003"
-			(at 322.58 265.43 0)
+			(at 271.78 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18400,7 +18091,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 322.58 261.62 0)
+			(at 271.78 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18410,7 +18101,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 322.58 265.43 0)
+			(at 271.78 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18421,7 +18112,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 322.58 265.43 0)
+			(at 271.78 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18432,7 +18123,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 322.58 265.43 0)
+			(at 271.78 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19734,7 +19425,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 304.8 265.43 0)
+		(at 254 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19744,7 +19435,7 @@
 		(dnp no)
 		(uuid "cad31efe-e10a-402f-a908-a214123dc066")
 		(property "Reference" "#FLG002"
-			(at 304.8 265.43 0)
+			(at 254 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19755,7 +19446,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 304.8 261.62 0)
+			(at 254 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19765,7 +19456,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 304.8 265.43 0)
+			(at 254 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19776,7 +19467,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 304.8 265.43 0)
+			(at 254 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19787,7 +19478,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 304.8 265.43 0)
+			(at 254 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19804,79 +19495,6 @@
 			(project "nano_4809"
 				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
 					(reference "#FLG002")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:Fiducial")
-		(at 391.16 273.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "cb3ff098-eb05-4824-a9b9-f8c76f9a4f2e")
-		(property "Reference" "FIDe1"
-			(at 391.16 267.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 391.16 269.875 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Fiducial:Fiducial_0.75mm_Mask1.5mm"
-			(at 391.16 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Fiducial Marker"
-			(at 391.16 273.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "nano_4809"
-				(path "/f5301467-4249-4d38-beb8-3f18b7344960"
-					(reference "FIDe1")
 					(unit 1)
 				)
 			)
