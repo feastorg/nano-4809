@@ -1954,7 +1954,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/LED_TX")
+			(net "/LED_RX")
 			(uuid "cdab75b4-ebbf-4c62-ae4d-81b1c443299e")
 		)
 		(embedded_fonts no)
@@ -4901,7 +4901,7 @@
 			(size 1.15 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/LED_TX")
+			(net "/LED_RX")
 			(uuid "1b1f15af-8fb6-4aab-9e90-b76f042c865c")
 		)
 		(pad "2" smd roundrect
@@ -5630,7 +5630,7 @@
 			(size 1.15 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.217391)
-			(net "/LED_RX")
+			(net "/LED_TX")
 			(uuid "e52016b5-fbe8-4a83-bc22-f91afedd0a45")
 		)
 		(pad "2" smd roundrect
@@ -6295,7 +6295,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/LED_RX")
+			(net "/LED_TX")
 			(uuid "c7ed1131-7fc4-4fb0-bc20-3aaa610cf571")
 		)
 		(embedded_fonts no)
@@ -16560,7 +16560,7 @@
 		(end 71.4 80.22)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/LED_TX")
+		(net "/LED_RX")
 		(uuid "baffafc6-4012-4377-b0c5-e97ead9eb2e8")
 	)
 	(segment
@@ -16568,7 +16568,7 @@
 		(end 70.695 80.22)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/LED_TX")
+		(net "/LED_RX")
 		(uuid "cfdbf333-7144-460f-9699-5b17708843bb")
 	)
 	(segment
@@ -18296,7 +18296,7 @@
 		(end 75.37 87.245)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/LED_RX")
+		(net "/LED_TX")
 		(uuid "15d7b9cc-e0e4-4d2e-a2ee-10d35f82123c")
 	)
 	(segment
@@ -18304,7 +18304,7 @@
 		(end 75.37 84.34)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/LED_RX")
+		(net "/LED_TX")
 		(uuid "4d396128-3cf5-4c10-a23c-1b8d9cbba577")
 	)
 	(segment
@@ -18312,7 +18312,7 @@
 		(end 74.045 88.57)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/LED_RX")
+		(net "/LED_TX")
 		(uuid "b424979f-7077-4416-b5fb-a771346dd0b8")
 	)
 	(segment
@@ -18320,7 +18320,7 @@
 		(end 75.99 83.72)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "/LED_RX")
+		(net "/LED_TX")
 		(uuid "fbd21add-918c-48b9-8ac5-2f25cff72132")
 	)
 	(segment

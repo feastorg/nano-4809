@@ -8424,7 +8424,7 @@
 		)
 		(uuid "16f0b26c-858c-45b3-8e6b-86ac1162b3f9")
 	)
-	(label "LED_TX"
+	(label "LED_RX"
 		(at 163.83 101.6 180)
 		(effects
 			(font
@@ -8554,7 +8554,7 @@
 		)
 		(uuid "33f5a28d-f996-4064-802e-2265ff90327b")
 	)
-	(label "LED_RX"
+	(label "LED_TX"
 		(at 214.63 101.6 180)
 		(effects
 			(font
@@ -8964,7 +8964,7 @@
 		)
 		(uuid "89aa2891-4abd-47c3-b06c-3e15f3135001")
 	)
-	(label "LED_RX"
+	(label "LED_TX"
 		(at 203.2 100.33 270)
 		(effects
 			(font
@@ -9174,7 +9174,7 @@
 		)
 		(uuid "ae7a2f2b-eec9-4d0c-a51f-284b9bf7d239")
 	)
-	(label "LED_TX"
+	(label "LED_RX"
 		(at 152.4 100.33 270)
 		(effects
 			(font
