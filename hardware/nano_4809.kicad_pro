@@ -113,6 +113,7 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
+        "track_not_centered_on_via": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
