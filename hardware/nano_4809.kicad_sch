@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "nano-4809")
-		(date "2026-12-14")
+		(date "2026-12-17")
 		(rev "r1")
 	)
 	(lib_symbols
