@@ -3359,7 +3359,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -4.25 -3.16) (xy -4.590001 -3.63) (xy -3.91 -3.63)
+				(xy -4.073 -3.337) (xy -4.413 -3.807) (xy -3.733 -3.807)
 			)
 			(stroke
 				(width 0.12)
@@ -14569,7 +14569,7 @@
 		)
 	)
 	(gr_text "${SOURCE_STAMP_PATH}"
-		(at 68.83 88.435 0)
+		(at 68.86 88.435 0)
 		(layer "B.SilkS")
 		(uuid "4e86ae0d-3dc0-4f33-bf36-125d37dfff97")
 		(effects
