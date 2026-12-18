@@ -96,43 +96,46 @@ The pre-fab checklist and how to order from JLC are in bread-infra's
 
 - [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
 
-The box stays unticked: check 7 waits on #4, live JLC stock checked at order time.
+The box stays unticked: check 7 waits on #4, live JLC stock checked at order time, and check 8
+waits for the owner's sign-off on the new renders.
 
-The board files after d10530a (pin labels, thermal reliefs, and the via, track and silkscreen
-fixes of 2026-12-17) supersede it: check 1 waits for main's build of them, and the checks below
-are re-run on that build. The record below is d10530a's.
+On the board files as merged by PR #16, 2026-12-17, with bread-infra v1.21.4. They supersede
+d10530a's record (PR #12): pin labels, thermal reliefs, and via, track and silkscreen fixes.
 
-On the board files as merged by PR #12, 2026-12-15, with bread-infra v1.21.4:
-
-1. Build and order sheet: passed on d10530a, 2026-12-15. Main's Docs Pipeline run
-   [49643077008](https://github.com/feastorg/nano-4809/actions/runs/49643077008) passed every
+1. Build and order sheet: passed on 89c69a9, 2026-12-17. Main's Docs Pipeline run
+   [50221236132](https://github.com/feastorg/nano-4809/actions/runs/50221236132) passed every
    job, and its `nano-4809_JLC_order.md` reads `Ready to order`, stamp
-   `github.com/feastorg/nano-4809 r1 d10530a`: 4 layers, 1.6 mm, lead-free HASL, green and white,
+   `github.com/feastorg/nano-4809 r1 89c69a9`: 4 layers, 1.6 mm, lead-free HASL, green and white,
    1 oz outer and inner, Standard assembly on both sides, 52 parts JLC places on 36 BOM lines.
-2. BOM: passed. `validate_board.py --prefab`: 54 fitted parts (52 SMD), 0 not ready to order.
-   `jlc_align.py check`: 52 JLC parts, 35 C-numbers, 7 with a correction (U1 to U5 at 270
-   degrees, J1's origin 1.571 mm off, D2's 0.477 mm off), residual 0.24 mm or less. In JLC's
-   placement preview, D1, D4 and D5 show JLC's pin-1 mark on the other terminal: a numbering
-   difference, so do not rotate them. D2's big body must sit on its big pad, pad 1, on +5V. The
-   hand list is J2 and J3, PRPC015SAAN-RC.
-3. DRC and ERC: passed. All severities: 0 errors, 0 unconnected, 0 parity; DRC's 7 warnings are
-   silk_edge_clearance, J1's, J2's and J3's silkscreen clipped at the board edge, and ERC has none.
+2. BOM: passed. `validate_board.py --prefab`: all 54 fitted parts ready to order (52 JLC, 2 by
+   hand). `jlc_align.py check`: 52 JLC parts, 35 C-numbers, 7 with a correction (U1 to U5 at 270
+   degrees, U4 also 0.032 mm off, J1's origin 1.571 mm off, D2's 0.477 mm off), residual 0.24 mm
+   or less. Check first in JLC's placement preview, as the order sheet says:
+   - D1, D3, D5: JLC's pin-1 dot on the anode is expected, don't rotate. Their parts (KT-0805G
+     C2297 green, KT-0805Y C2296 yellow) use JLC's `LED0805-R-RD` model, numbered the other way
+     round from KiCad's footprint: a numbering difference, not a rotation error. D4, now the red
+     NCD0805R1 (C84256, `LED0805-RD`), matches and needs no check.
+   - D2: big body on big pad, pad 1, on +5V. Its symbol's pin-1 name is the other pad's.
+   The hand list is J2 and J3, PRPC015SAAN-RC.
+3. DRC and ERC: passed. All severities: 0 errors, 0 unconnected, 0 parity; ERC has none. DRC's
+   12 warnings: 7 silk_edge_clearance (J1's, J2's and J3's silkscreen clipped at the board edge)
+   and 5 lib_footprint_mismatch, D5, D7, U1, U3 and U4, whose silkscreen was edited on purpose
+   (D5's bottom line, D7's edge line, the U1, U3 and U4 pin-1 triangles).
 4. Case and outline: does not apply. A Grain has no case format.
-5. Footprints: passed. Every footprint was compared with its maker's land pattern: no pin-1 or
-   numbering error, and every pad covers its leads. Minor deviations, kept for r1: U2 (CH340X)
-   pads 0.35 mm wide against EasyEDA's 0.28 (no WCH land pattern in hand); U3 and U4 on IPC
-   SOT-23 pads; J1 as KiCad-Master-Lib's footprint (contact lands KiCad's, not HRO's); D7's
-   D_SMA checked against EasyEDA; D6's SOD-323 pads 0.6 x 0.45 mm against Hottech's 0.7 x 0.7;
-   F1's pad gap 0.70 mm against Bourns' 1.00; D3, the LEDs and C5 at hand-solder sizes; the
-   passives at KiCad's IPC sizes.
-6. Silkscreen: passed. Every diode's bracket is on its cathode, pad 1 (D1 to D7, D2 on B); C5's
-   + mark is on pad 1; U1 to U5 carry their pin-1 triangles; `VIN` is over J3.1, the square pad,
-   on /VIN; JP1's `1` and `3` are over DTR and RTS; the test pads read `UPDI`, `+5V` and `GND`.
+5. Footprints: passed, as recorded for d10530a; PR #16 changed silkscreen only, no pads. Minor
+   deviations, kept for r1: U2 (CH340X) pads 0.35 mm wide against EasyEDA's 0.28 (no WCH land
+   pattern in hand); U3 and U4 on IPC SOT-23 pads; J1 as KiCad-Master-Lib's footprint (contact
+   lands KiCad's, not HRO's); D7's D_SMA checked against EasyEDA; D6's SOD-323 pads
+   0.6 x 0.45 mm against Hottech's 0.7 x 0.7; F1's pad gap 0.70 mm against Bourns' 1.00; D3, the
+   LEDs and C5 at hand-solder sizes; the passives at KiCad's IPC sizes.
+6. Silkscreen: passed on the board files of PR #16. Every header pin carries its Nano name on
+   F (A1 and A2 on B, above J3); the test pads read `UPDI`, `+5V` and `GND` beside TP1, TP2 and
+   TP3; every diode's bracket is on its cathode, pad 1 (D1 to D7, D2 on B); C5's + mark is on
+   pad 1; U1 to U5 carry their pin-1 triangles; JP1's `1` and `3` are over DTR and RTS; the
+   source-stamp path run is on B under J3.
 7. Open issues: not passed. #4 (live JLC stock, checked at order) affects the order; #7 (board
    entry and bootloader) and #1 (architecture) are open too.
-8. Renders: passed. The renders of main's build of d10530a were signed off on 2026-12-15.
-   d10530a stays the commit to order from: main's later d90c223 only removed the
-   unused footprint library, and its JLC BOM and CPL are byte-identical to d10530a's. The renders:
+8. Renders: waiting for the owner's sign-off on the renders of main's build of 89c69a9:
    - [board top](https://feastorg.github.io/nano-4809/renders/board_top.png)
    - [board bottom](https://feastorg.github.io/nano-4809/renders/board_bottom.png)
    - [JLC panel top](https://feastorg.github.io/nano-4809/kibot/nano-4809_JLC_panel_top.png)
