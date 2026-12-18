@@ -12397,7 +12397,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Red_TX"
+		(property "Value" "LED_Green_RX"
 			(at 172.72 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12440,7 +12440,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Foshan NationStar"
+		(property "Manufacturer" "Hubei KENTO Elec"
 			(at 172.72 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12451,7 +12451,7 @@
 				)
 			)
 		)
-		(property "MPN" "NCD0805R1"
+		(property "MPN" "KT-0805G"
 			(at 172.72 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12462,7 +12462,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C84256"
+		(property "LCSC" "C2297"
 			(at 172.72 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -14151,7 +14151,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Green_RX"
+		(property "Value" "LED_Red_TX"
 			(at 223.52 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14194,7 +14194,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO Elec"
+		(property "Manufacturer" "Foshan NationStar"
 			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -14205,7 +14205,7 @@
 				)
 			)
 		)
-		(property "MPN" "KT-0805G"
+		(property "MPN" "NCD0805R1"
 			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -14216,7 +14216,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2297"
+		(property "LCSC" "C84256"
 			(at 223.52 101.6 0)
 			(hide yes)
 			(show_name no)

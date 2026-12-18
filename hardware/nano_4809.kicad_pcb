@@ -4708,7 +4708,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Red_TX"
+		(property "Value" "LED_Green_RX"
 			(at 0 1.65 180)
 			(layer "F.Fab")
 			(uuid "09eff1cd-d2b5-49f8-99cd-0c8f23a59303")
@@ -4754,7 +4754,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Foshan NationStar"
+		(property "Manufacturer" "Hubei KENTO Elec"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4766,7 +4766,7 @@
 				)
 			)
 		)
-		(property "MPN" "NCD0805R1"
+		(property "MPN" "KT-0805G"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4778,7 +4778,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C84256"
+		(property "LCSC" "C2297"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -5437,7 +5437,7 @@
 				)
 			)
 		)
-		(property "Value" "LED_Green_RX"
+		(property "Value" "LED_Red_TX"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "a0f53c91-3347-48af-8241-f8edde18c10b")
@@ -5483,7 +5483,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Hubei KENTO Elec"
+		(property "Manufacturer" "Foshan NationStar"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5495,7 +5495,7 @@
 				)
 			)
 		)
-		(property "MPN" "KT-0805G"
+		(property "MPN" "NCD0805R1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5507,7 +5507,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2297"
+		(property "LCSC" "C84256"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

@@ -33,6 +33,10 @@ four layers, parts on both sides.
   Every. Uploads use an Optiboot bootloader on that port through MegaCoreX with the Nano Every
   pin numbering; the stock "Arduino Nano Every" board entry expects the Every's SAMD11 bridge
   and does not work.
+- The TX and RX LEDs show the bridge's side of the link, as on nano-328p and Arduino's boards.
+  D4 (red, TX) sits on MCU_RX and lights while the CH340X sends to the MCU; D3 (green, RX) sits
+  on MCU_TX and lights while the MCU sends to the CH340X. D5 (yellow) is L on D13, D1 (green)
+  is power.
 - The bootloader goes on once, over UPDI, through the pads TP1 (UPDI, through R6 470R), TP2
   (+5V) and TP3 (GND). That step must also set the reset pin to RESET (fuse SYSCFG0
   RSTPINCFG): the factory value is GPIO.
