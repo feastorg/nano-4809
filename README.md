@@ -8,7 +8,7 @@ four layers, parts on both sides.
 
 ## Status
 
-- Revision: r1, laid out and routed, not yet ordered. `just check` passes ERC and DRC (with
+- Revision: r1, tagged at 89c69a9, not yet ordered. `just check` passes ERC and DRC (with
   schematic parity).
 - Known issues and the remaining work: [open issues](https://github.com/feastorg/nano-4809/issues).
 
@@ -94,10 +94,7 @@ part number when JLC places it, or `hand` when it is soldered by hand (the two p
 The pre-fab checklist and how to order from JLC are in bread-infra's
 [jlc-ordering.md](https://github.com/feastorg/bread-infra/blob/main/docs/jlc-ordering.md#pre-fab-checklist).
 
-- [ ] Pre-fab checklist passed on commit <sha>, <YYYY-MM-DD>
-
-The box stays unticked: check 7 waits on #4, live JLC stock checked at order time, and check 8
-waits for the owner's sign-off on the new renders.
+- [x] Pre-fab checklist passed on commit 89c69a9, 2026-12-23, tagged `r1`
 
 On the board files as merged by PR #16, 2026-12-17, with bread-infra v1.21.4. They supersede
 d10530a's record (PR #12): pin labels, thermal reliefs, and via, track and silkscreen fixes.
@@ -133,9 +130,10 @@ d10530a's record (PR #12): pin labels, thermal reliefs, and via, track and silks
    TP3; every diode's bracket is on its cathode, pad 1 (D1 to D7, D2 on B); C5's + mark is on
    pad 1; U1 to U5 carry their pin-1 triangles; JP1's `1` and `3` are over DTR and RTS; the
    source-stamp path run is on B under J3.
-7. Open issues: not passed. #4 (live JLC stock, checked at order) affects the order; #7 (board
-   entry and bootloader) and #1 (architecture) are open too.
-8. Renders: waiting for the owner's sign-off on the renders of main's build of 89c69a9:
+7. Open issues: passed. #4: every JLC part was in stock on 2026-12-23, the lowest the ATmega4809
+   (C1340041) at 407; check again when ordering. #7 (board entry and bootloader) does not affect
+   the order.
+8. Renders: signed off on 2026-12-23, on main's build of 89c69a9:
    - [board top](https://feastorg.github.io/nano-4809/renders/board_top.png)
    - [board bottom](https://feastorg.github.io/nano-4809/renders/board_bottom.png)
    - [JLC panel top](https://feastorg.github.io/nano-4809/kibot/nano-4809_JLC_panel_top.png)
