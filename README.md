@@ -59,6 +59,9 @@ four layers, parts on both sides.
 - Ratings on VIN: U3 28 V operating and 30 V absolute maximum; C14, C15, C16 and R13 50 V. D7
   (SMAJ22A, 22 V standoff) clamps the ringing of a hot-plugged supply on the ceramic input caps.
   It is not a surge protector: its 35.5 V clamp at 11.3 A is past U3's 30 V maximum.
+- **Plugging in a live supply:** r1 is marked 7-21V, but above 18 V connect the supply first and
+  switch it on afterwards. With about 1 m of cable, the ringing on the input caps peaks near 19 V
+  from 12 V, just under 30 V from 18 V, and 30 to 34 V from 21 V (my estimate, not measured).
 - VIN has no reverse-polarity protection, as on nano-328p. A reversed supply forward-biases D7
   and can destroy it.
 - On USB power alone, U3's high-side body diode back-feeds about 4 V from +5V onto the VIN
