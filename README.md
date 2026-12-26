@@ -67,19 +67,32 @@ Optiboot on USART3 at 115200 baud. `Serial` is the USB port, `Serial1` is D0 and
 
 ### First upload: the bootloader, once per board
 
-It takes a 5 V USB-serial adapter wired as a SerialUPDI programmer (avrdude's `serialupdi`) and the
-three pads by the reset circuit:
+It takes a SerialUPDI adapter (avrdude's `serialupdi`) at 5 V and two wires, soldered to the pads by
+the reset circuit. Power the board from its own USB-C port and leave the adapter's 5V open:
 
 | Adapter | Board |
 | --- | --- |
-| RX | TP1 (UPDI) |
-| TX | TP1 (UPDI), through a small Schottky diode such as a BAT54, band towards TX |
+| UPDI | TP1 (UPDI) |
 | GND | TP3 (GND) |
-| 5V | TP2 (+5V) |
 
-The 470R that the UPDI line needs is on the board (R6), so add none at TP1. Many adapters also have
-1 to 2.2 kΩ in their TX line; if yours has none, put 470 Ω in series with the diode. Leave the USB-C
-port unplugged while the adapter supplies +5V. Then, with the adapter's port:
+To power the board from the adapter instead, connect its 5V to TP2 (+5V) and leave the USB-C port
+unplugged.
+
+The adapter can be any of these:
+
+- A ready-made SerialUPDI adapter.
+- A plain 5 V USB-serial adapter. Its RX is the UPDI wire. Join its TX to that wire through a small
+  Schottky diode such as a BAT54, band towards TX. Many adapters have 1 to 2.2 kΩ in their TX line; if
+  yours has none, put 470 Ω in series with the diode. Without a diode, use a resistor that makes 4.7 kΩ
+  in total with the adapter's own; [it is less
+  reliable](https://github.com/SpenceKonde/AVR-Guidance/blob/master/UPDI/jtag2updi.md).
+- A spare 5 V Arduino Uno or classic Nano as that USB-serial adapter. Wire its RESET to its GND, so its
+  MCU stays off the serial lines; it needs no sketch. Its pin 1 (TX) is then the UPDI wire, and its
+  pin 0 (RX) joins it through the diode, band towards pin 0, or through 3.9 kΩ. These boards have 1 kΩ in
+  both lines already. I worked this out from their schematics and have not tried it.
+
+The 470R that the UPDI line needs is on the board (R6), so add none at TP1. With both USB cables in there
+are two serial ports, so name the adapter's, not the board's:
 
 ```sh
 pio run -d firmware -e nano_4809_bootloader -t bootloader --upload-port /dev/ttyUSB0
