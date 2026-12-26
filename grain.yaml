@@ -12,7 +12,7 @@ version:
 
 license:
   hardware: "CERN-OHL-S-2.0"
-  firmware: null
+  firmware: "GPL-3.0-or-later"
   documentation: null
 
 repository:
@@ -89,8 +89,10 @@ hardware:
     - item: "jlc_side:U4"
       reason: *two_sided
 
-firmware: null
+firmware:
+  language: "C++"
+  framework: "arduino"
 
 metadata:
   tags: ["nano", "atmega4809", "dev-board"]
-  updated: "2026-12-17"
+  updated: "2026-12-26"
