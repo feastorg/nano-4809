@@ -34,11 +34,13 @@ This project contains both software and hardware components, which are licensed 
 
 **Documentation**: Documentation specific to software components is licensed under GPL-3.0-or-later. Documentation specific to hardware components is licensed under CERN-OHL-S-2.0. General project documentation not specific to software or hardware is dual-licensed under GPL-3.0-or-later and CERN-OHL-S-2.0, at your option.
 
+**Third-party files**: Files made by others and included as received, such as manufacturers' datasheets, SPICE models, and 3D models, are not covered by the licenses above, even when a contributor added them. They keep their own copyright and license terms. Work that contributors wrote themselves, and the BREAD designs this project builds on, are not third-party files.
+
 ## Contributions
 
 For purposes of this project, "Contribution" means any work of authorship, including modifications or additions to existing work, that is intentionally submitted for inclusion. "Submitted" means any form of communication sent to the project maintainers, including but not limited to pull requests, patches, commits, issues, or electronic communications, excluding communications conspicuously marked "Not a Contribution."
 
-Unless you explicitly state otherwise, any Contribution you submit shall be licensed under the applicable license(s) described above, without any additional terms or conditions. By submitting a Contribution, you represent that you have the right to license it under these terms.
+Except for third-party files, and unless you explicitly state otherwise, any Contribution you submit shall be licensed under the applicable license(s) described above, without any additional terms or conditions. By submitting a Contribution, you represent that you have the right to license it under these terms or, for a third-party file, that its own terms allow it to be included here.
 
 ## Patent Notice
 
